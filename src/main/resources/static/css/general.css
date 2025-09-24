@@ -1,0 +1,142 @@
+/*-------------------------------- Affichage général des pages --------------------------------*/
+
+html {
+    position: relative;
+    min-height: 90%;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 60px;
+}
+
+ul{
+    list-style-type: none
+}
+
+.error {
+    background-color: red;
+}
+
+main h1 {
+     display: flex;
+     justify-content: center;
+}
+
+/*-------------------------------------- Haut de page --------------------------------------*/
+
+.entete {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logos {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+}
+
+.logoEni img {
+    height: 150px;
+    width: 150px;
+}
+
+.logoAdmin{
+    height: 40px;
+    width: 40px;
+}
+
+.formModifProfil {
+    display: flex;
+    flex-direction: row ;
+}
+
+#titreAdmin{
+    color: #b9000f;
+}
+
+.adminHeader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em; /* espace entre les éléments */
+}
+
+/*-------------------------------- Liens de navigations (Sommaire) --------------------------------*/
+
+.langue{
+    display: flex;
+    flex-direction: row;
+    /*justify-content: space-around;*/
+}
+
+.langue a{
+    margin: 2px;
+}
+
+.langue img{
+
+    height: 15px;
+    width: 25px;
+}
+
+/*-------------------------------- Liens de navigations (Sommaire) --------------------------------*/
+
+.liensNav {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border-radius: 0 0 10px 10px;
+    padding: 0.5em 0;
+}
+
+.liensList {
+    display: flex;
+    flex-direction: row;
+    gap: 2em;
+    margin: 0;
+    padding: 0 2em;
+    width: auto;
+}
+
+.liensList li {
+    display: flex;
+    align-items: center;
+}
+
+.liensList a, .liensList button, .userViewAdmin a {
+    color: #222;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1em;
+    background: none;
+    border: none;
+    padding: 0.5em 1em;
+    border-radius: 6px;
+    transition: background 0.2s, color 0.2s;
+    cursor: pointer;
+}
+
+.liensList a:hover, .liensList button:hover, .userViewAdmin a {
+    background: #6e6e6e;
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+/*----------------------------------------- Bas de page -----------------------------------------*/
+
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 0;
+}
+
+footer .langue{
+    display: flex;
+    justify-content: center;
+}
+
+.footerStyle{
+    text-align: center;
+}
